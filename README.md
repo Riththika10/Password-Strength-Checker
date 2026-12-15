@@ -34,8 +34,6 @@ Password Strength Checker is a Python-based cybersecurity project that checks pa
 
 ## Password Strength Scoring
 
-
-
 The program checks seven rules:
 1. Minimum 12 characters.
 2. At least one lowercase letter.
@@ -50,7 +48,6 @@ Each passed rule adds one point.
 - Strong: 7 points, with at least 12 characters and not a common password.
 - Medium: 4 to 6 points, unless the password is common.
 - Weak: 0 to 3 points, or a common password.
-
 ## Test Results
 
 | Test Password | Expected Result |
